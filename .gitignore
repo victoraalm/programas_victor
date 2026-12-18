@@ -1,4 +1,9 @@
-# Só a lista de programas vai para o GitHub (repositório público programas_victor)
+# Vai para o GitHub (repositório público programas_victor): o instalador, a lista e o LEIA-ME
 *
 !.gitignore
+!.gitattributes
 !programas.json
+!README.md
+!Instalar Programas.cmd
+!motor/
+!motor/instalador.ps1
