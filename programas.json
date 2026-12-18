@@ -1,0 +1,21 @@
+{
+  "versao_lista": 1,
+  "programas": [
+    {
+      "nome": "QueueFlow",
+      "titulo": "QueueFlow",
+      "descricao": "Gestão de filas e atendimentos do CDR Extrema",
+      "repo": "victoraalm/queue-flow-releases",
+      "zip": "QueueFlow.zip",
+      "pasta": "QueueFlow"
+    },
+    {
+      "nome": "CentralArmazem",
+      "titulo": "Central Armazém",
+      "descricao": "Análises para a liderança do armazém do CDR Extrema (em desenvolvimento)",
+      "repo": "victoraalm/central-armazem-releases",
+      "zip": "CentralArmazem.zip",
+      "pasta": "CentralArmazem"
+    }
+  ]
+}
