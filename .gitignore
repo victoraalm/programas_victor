@@ -7,3 +7,8 @@
 !Instalar Programas.cmd
 !motor/
 !motor/instalador.ps1
+# Fora do zip publicado: o teste do Recuperar e as notas de cada versão
+!testes/
+!testes/testar_recuperar.ps1
+!notas/
+!notas/*.md
